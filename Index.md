@@ -6,5 +6,5 @@ TOC
 
 | Topic                                                 | Description                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ |
-| [Development Process](./development process)          | Documents related to software development process            |
+| [Development Process](./index)          | Documents related to software development process            |
 | [Code Review Process](./)                             | Documents related to code review process, definition of done |
