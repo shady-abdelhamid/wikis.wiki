@@ -1,4 +1,4 @@
-# wikis Wiki
+# Index
 
 This is a wikis index. this is the only true source to find everything needed for wikis project
 
